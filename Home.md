@@ -1,4 +1,9 @@
 FrameWork Description - Maven FrameWork with Selenium and Cucumber
+* Prerequisite To Set Up Test Automation FrameWork:
+	* Set up JDK on your system (JDK 1.8 or the latest version)
+	* Install Eclipse
+	* Install Cucumber plugin from Eclipse
+	* Install Maven
 * We have used Maven to manage dependencies through pom.xml.
 * Test report captures the screenshot for failed scenarios only
 * Test Runner File helps runs the test cases 
